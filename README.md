@@ -1,0 +1,1 @@
+# Skin-Cancer-and-Pneumonia-Prediction
